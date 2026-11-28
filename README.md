@@ -12,9 +12,9 @@ Provide decision makers with a trusted view of order-level sales performance, cu
 
 ### Retail Decision Control: Sales, Returns and Inventory Transparency
 
-**Challenge:** The source package combined order headers, incomplete order lines, return transactions, customer records, inventory, and promotions. Combining these without grain and reconciliation controls could make product-level revenue or profit appear to represent the whole business.
+#### **Challenge:** The source package combined order headers, incomplete order lines, return transactions, customer records, inventory, and promotions. Combining these without grain and reconciliation controls could make product-level revenue or profit appear to represent the whole business.
 
-**Approach:** Profiled all nine CSV sources; checked missing values, exact duplicates, date validity, numeric fields, and selected key relationships; treated `orders_data.csv` as the authoritative sales source; and used a shared `DimDate` plus governed measures for report calculations. The Power BI report organizes sales, product/inventory/promotion context, and returns into separate decision views.
+#### **Approach:** Profiled all nine CSV sources; checked missing values, exact duplicates, date validity, numeric fields, and selected key relationships; treated `orders_data.csv` as the authoritative sales source; and used a shared `DimDate` plus governed measures for report calculations. The Power BI report organizes sales, product/inventory/promotion context, and returns into separate decision views.
 
 ### **Verified evidence.**
 
@@ -24,9 +24,9 @@ Provide decision makers with a trusted view of order-level sales performance, cu
 - The largest documented refund reason is “Wrong item” at approximately **$0.70M**; this is a descriptive reason total, not a proven root cause.
 - Promotion-linked sales are reported as association, not incremental lift or promotion profitability.
 
- **Decision value:** The report helps a reviewer distinguish reliable order-level sales and return activity from product-line analysis that is not complete enough for enterprise revenue or margin claims. It also makes the evidence limitations visible rather than hiding them.
+ #### **Decision value:** The report helps a reviewer distinguish reliable order-level sales and return activity from product-line analysis that is not complete enough for enterprise revenue or margin claims. It also makes the evidence limitations visible rather than hiding them.
 
-**Limitations:** The dataset's source organization and provenance are unknown. The project does not establish that the findings generalize to a real retailer, identify causal drivers, measure realized business outcomes, or validate an intervention. The 2026 annual amount is incomplete relative to a full-year comparison. Return Activity Rate is an event-date proxy, not a cohort return rate.
+#### **Limitations:** The dataset's source organization and provenance are unknown. The project does not establish that the findings generalize to a real retailer, identify causal drivers, measure realized business outcomes, or validate an intervention. The 2026 annual amount is incomplete relative to a full-year comparison. Return Activity Rate is an event-date proxy, not a cohort return rate.
 
 ## Important data scope
 
