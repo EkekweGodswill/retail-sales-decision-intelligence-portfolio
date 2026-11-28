@@ -63,12 +63,6 @@ The following screenshots show the four report pages after the Power BI Desktop 
 
 ![Customer & Returns Performance](screenshots/customer-returns-performance.png)
 
-## Open the Power BI report
-
-1. Open `powerbi/Retail Sales Report analysis.pbip` in Power BI Desktop.
-2. Set the `pDataFolder` parameter to the absolute path of this repository's `data/raw` folder.
-3. Refresh the model.
-4. Confirm the validation checks in [`documentation/qa_checklist.md`](documentation/qa_checklist.md).
 
 ## Core KPIs
 
