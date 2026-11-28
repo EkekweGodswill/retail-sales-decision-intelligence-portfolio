@@ -8,10 +8,18 @@ This Power BI portfolio project analyses retail sales performance, customer acti
 
 Provide decision makers with a trusted view of order-level sales performance, customer and return activity, delivery status, inventory position, and promotion-related sales.
 
+## Detailed portfolio case study
+
+I developed and analysed this project using SQL Server, conducting exploratory data analysis (EDA) to investigate sales trends, product and category performance, customer purchasing behaviour, inventory levels, employee performance, and profitability. I wrote SQL queries to identify business trends, assess KPIs, uncover data-quality issues, and generate actionable insights to support data-driven business decisions.&#x20;
+
+[Retail_sales_store_project.sql](Retail_sales_store_project.sql) 
+
+
+And also did the same in **Power BI**
+
 
 [📊 Power BI Dashboard Link](https://app.powerbi.com/view?r=eyJrIjoiOWUwNmIyMWItZTkxMS00MjBmLWI5NzQtNzRlZGI3YjQ2ZDY1IiwidCI6IjBiNWU0NGE4LWQ1MjctNGZjMy05NjExLWJmMjQ1MmY1ZTcyOCJ9)
 
-## Detailed portfolio case study
 
 ### Retail Decision Control: Sales, Returns and Inventory Transparency
 
