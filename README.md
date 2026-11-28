@@ -8,6 +8,9 @@ This Power BI portfolio project analyses retail sales performance, customer acti
 
 Provide decision makers with a trusted view of order-level sales performance, customer and return activity, delivery status, inventory position, and promotion-related sales.
 
+
+[📊 Power BI Dashboard Link](https://app.powerbi.com/view?r=eyJrIjoiOWUwNmIyMWItZTkxMS00MjBmLWI5NzQtNzRlZGI3YjQ2ZDY1IiwidCI6IjBiNWU0NGE4LWQ1MjctNGZjMy05NjExLWJmMjQ1MmY1ZTcyOCJ9)
+
 ## Detailed portfolio case study
 
 ### Retail Decision Control: Sales, Returns and Inventory Transparency
